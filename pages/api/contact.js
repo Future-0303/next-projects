@@ -20,10 +20,10 @@ async function handler(req, res) {
       message,
     };
     let client;
+    const connectionString =
+      process.env.MONGODB_ATLAS + "blog?retryWrites=true&w=majority";
     try {
-      const url =
-        process.env.MONGODB_ATLAS + "blog?retryWrites=true&w=majority";
-      client = await MongoClient.connect(url);
+      client = await MongoClient.connect(connectionString);
     } catch (error) {
       res.status(500).json({ message: "Could not connect to database." });
       return;
