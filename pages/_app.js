@@ -9,7 +9,7 @@ function MyApp({ Component, pageProps }) {
     <Provider session={pageProps.session}>
       <Layout>
         <Head>
-          <title>NextAuth</title>
+          <title>Dashboard</title>
         </Head>
         <Component {...pageProps} />
       </Layout>
