@@ -61,19 +61,19 @@ const PropertyCard = ({ property }: PropertyCardProps) => {
         </div>
 
         <div className="flex justify-center gap-4 text-green-900 text-sm mb-4">
-          {nightly && (
+          {nightly > 0 && (
             <p>
               <FaMoneyBill className="inline mr-2" />
               Nightly
             </p>
           )}
-          {weekly && (
+          {weekly > 0 && (
             <p>
               <FaMoneyBill className="inline mr-2" />
               Weekly
             </p>
           )}
-          {monthly && (
+          {monthly > 0 && (
             <p>
               <FaMoneyBill className="inline mr-2" /> Monthly
             </p>
